@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.techeazy</groupId>
     <artifactId>rms</artifactId>
-    <version>0.0.3</version>
+    <version>0.0.4</version>
     <name>rms</name>
     <packaging>jar</packaging>
     <description>rms</description>
