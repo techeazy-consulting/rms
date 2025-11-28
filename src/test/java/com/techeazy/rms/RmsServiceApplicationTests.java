@@ -1,4 +1,4 @@
-package com.techeazy.rmsservice;
+package com.techeazy.rms;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
